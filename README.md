@@ -12,6 +12,8 @@ Při vrtání z ruky se špatně hlídá sklon ve dvou směrech najednou. **Bull
 
 [STL, kusovník a montáž](STL/README.md) · [Nahrání firmwaru](docs/instalace.md) · [Přehled ikon](docs/ikony.png) · [Diagnostika napájení](docs/napajeni.md)
 
+**Kde začít** · [Stáhni celý projekt jako ZIP](https://github.com/lukucz/bullseye-c152/archive/refs/heads/main.zip) a rozbal ho. Nejdřív [nahraj firmware](docs/instalace.md) a vyzkoušej měření na stole. Pak vytiskni držák a před lepením vyzkoušej, že se do pouzdra vejde i koncovka tvého kabelu USB-C.
+
 ## Držák pro Makitu HP001G
 
 Adaptér zůstává na vrtačce. Pouzdro s C152 můžeš sejmout a zase nasadit. Čtyři páry magnetů ho přitáhnou k adaptéru a středicí lišta se dvěma různě tvarovanými kolíky určí jeho polohu.

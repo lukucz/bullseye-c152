@@ -6,7 +6,7 @@ Adaptér R8 se připevňuje na zadní kryt vrtačky **Makita HP001G (40 V max)**
 
 ## Co vytisknout
 
-Ze složky `STL` vytiskni **každý díl jednou**. Soubory jsou v milimetrech, v měřítku 1:1 a v tiskové poloze. Nech měřítko na 100 % a vypni automatické natáčení.
+Ze složky `STL` vytiskni **každý díl jednou**. Při společném importu zvol **čtyři samostatné objekty**. Soubory mají souřadnice v milimetrech a jsou už v tiskové poloze. Nech měřítko na 100 %, vypni automatické natáčení a rozmísti díly po podložce tak, aby se nepřekrývaly.
 
 | Soubor | Rozměry X × Y × Z v mm | Poloha na podložce |
 | --- | --- | --- |
@@ -17,9 +17,9 @@ Ze složky `STL` vytiskni **každý díl jednou**. Soubory jsou v milimetrech, v
 
 ### Výchozí nastavení tisku
 
-Pro **PETG** a trysku **0,4 mm** nastav výšku vrstvy **0,20 mm**, pět obvodových stěn a **20% výplň**. Oba tiskové projekty mají vypnuté podpěry. V náhledu vrstev zkontroluj hlavně přemostění drážky pro lištu a otvorů v rámečku.
+Pro **PETG** a trysku **0,4 mm** nastav výšku vrstvy **0,20 mm**, pět obvodových stěn a **20% výplň** typu mřížka. Vypni podpěry. V náhledu vrstev zkontroluj hlavně přemostění drážky pro lištu a otvorů v rámečku.
 
-V Bambu Studiu s profilem X1 Carbon vyšel odhad pro adaptér s lištou na 19 g a 48 minut, pro pouzdro s rámečkem na 21 g a 55 minut. Celkem tedy přibližně **40 g PETG a 1 hodina 43 minut**. Na jiné tiskárně se časy i spotřeba mohou lišit.
+V Bambu Studiu s profilem X1 Carbon a Generic PETG vyšly všechny čtyři díly na jedné podložce v jedné barvě na **39 g a 1 hodinu 33 minut**. Při tisku nadvakrát vyšel adaptér s lištou na 19 g a 48 minut, pouzdro s rámečkem ve dvou barvách na 21 g a 55 minut. Jde o odhady sliceru, čas i spotřeba se mohou lišit.
 
 ## Co dokoupit
 
@@ -27,7 +27,7 @@ V Bambu Studiu s profilem X1 Carbon vyšel odhad pro adaptér s lištou na 19 g 
 | ---: | --- | --- |
 | 8 ks | Kotoučový magnet **Ø 10 × 2,3 mm** | 4 do adaptéru ze strany vrtačky, 4 do pouzdra zevnitř. Vestavěné magnety C152 zůstávají na místě. |
 | 4 ks | Zatavovací závitová vložka **M2,5**, vnější Ø 3,5 mm, délka 4 mm | Do horní hrany těla pouzdra. Otvory v modelu mají Ø 3,16 mm a hloubku 4,9 mm. |
-| 4 ks | Šroub **M2,5 × 6 mm** s válcovou hlavou | Skrz rámeček do vložek. Zahloubení v rámečku má Ø 5,32 mm a hloubku 2,55 mm. |
+| 4 ks | Šroub **M2,5 × 6 mm** s válcovou hlavou, délka měřená pod hlavou | Skrz rámeček do vložek. Zahloubení v rámečku má Ø 5,32 mm a hloubku 2,55 mm. |
 | 4 ks | Nerezový šroub **3,0 × 30 mm** z Hornbachu | Skrz adaptér místo původních šroubů zadního krytu Makity. Na konkrétní HP001G tato náhrada pasovala. |
 | malé množství | Lepidlo vhodné na PETG a povrch magnetů, například dvousložkový epoxid | Na boky magnetů a spodní stranu lišty |
 
@@ -41,7 +41,9 @@ Před prací na vrtačce ji vypni a vyjmi akumulátor podle [návodu Makita HP00
 
 ### 1. Vyzkoušej díly nasucho
 
-Odstraň otřepy z dosedacích ploch. Zkus usadit C152 do pouzdra, srovnej USB-C s výřezem a přilož rámeček. Ověř přístup ke kabelu a volný chod všech tří tlačítek. Modul zase vyjmi.
+Odstraň otřepy z dosedacích ploch. Usaď C152 do pouzdra a srovnej USB-C s otvorem v těle. **Výřez na spodní straně rámečku musí navazovat na otvor USB-C.** Šrouby pasují i při otočení rámečku o 180°, ale větší koncovka pak může narazit do jeho hrany.
+
+Zkus zasunout svůj kabel až na doraz a ověř volný chod všech tří tlačítek. V nejtěsnějším místě zbývá v modelu mezi tělem C152 a rámečkem jen asi 0,14 mm. Pokud rámeček nedosedá, zkontroluj polohu modulu a otřepy. Mezeru nestahuj silou šroubů. Kabel odpoj a modul vyjmi.
 
 Vlož lištu do drážky na čele adaptéru a přilož prázdné pouzdro. **Kulatý kolík musí zapadnout do kulatého otvoru, podlouhlý do podlouhlého.** Při opačné orientaci pouzdro nedosedne. Označ si správnou polohu lišty i horní hranu obou dílů.
 
@@ -51,6 +53,8 @@ Vlož lištu do drážky na čele adaptéru a přilož prázdné pouzdro. **Kula
 
 ### 3. Zkontroluj polaritu a vlep magnety
 
+Nejdřív vyzkoušej, že magnety dosednou na dno všech osmi kapes. V modelu mají kapsy průměr 10,22 mm v adaptéru a 10,26 mm v pouzdře. Nad magnetem tloušťky 2,3 mm zbývá k přístroji jen asi 0,4 mm. Tloušťka 3 mm by už bránila usazení C152.
+
 1. Přilož každý ze čtyř magnetů pouzdra zvlášť k odpovídajícímu magnetu na zadní straně C152. Označ si plochu, která se přitahuje k přístroji, a pozici magnetu.
 2. Usaď je do kapes zevnitř pouzdra, označenou plochou směrem k C152. Na boky dej jen tolik lepidla, aby magnet dosedl na dno. Nech lepidlo vytvrdit.
 3. Přilož adaptér k pouzdru podle značek. Ze strany vrtačky postupně vyzkoušej další čtyři magnety. Každý se musí přitahovat ke svému protějšku. Před vyjmutím označ vždy stejnou stranu, například tu, kterou vidíš zvenku.
@@ -58,7 +62,7 @@ Vlož lištu do drážky na čele adaptéru a přilož prázdné pouzdro. **Kula
 
 ### 4. Zavři pouzdro a upevni adaptér
 
-Vlož C152 displejem nahoru a nasaď rámeček. Čtyři šrouby **M2,5 × 6 mm** utahuj postupně do kříže. Zkontroluj, že rámeček netlačí na sklo ani tlačítka.
+Vlož C152 displejem nahoru a nasaď rámeček výřezem k USB-C. Čtyři šrouby **M2,5 × 6 mm** utahuj postupně do kříže. Zkontroluj, že rámeček netlačí na sklo ani tlačítka. Ještě na stole vyzkoušej [první měření](../README.md#první-měření).
 
 Na zadním krytu HP001G nahraď čtyři původní šrouby nerezovými **3,0 × 30 mm** vedenými přes adaptér. Před dotažením ověř závit, délku a průměr hlavy na své vrtačce. Průchozí otvory v adaptéru mají Ø 3,4 mm, zahloubení pro hlavy Ø 6,8 mm. Hlava musí zůstat pod dosedací plochou. Pokud šroub klade nezvyklý odpor nebo se kryt rozevírá, montáž přeruš.
 
