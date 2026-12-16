@@ -1,0 +1,46 @@
+# Místní nastavení a přístupové údaje
+.local/
+.env
+.env.*
+*.local
+*.local.*
+*[Ss]ecret*
+*[Cc]redential*
+*[Pp]assword*
+*.token
+*.jks
+*.kdbx
+.ssh/
+id_rsa*
+id_ed25519*
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+.netrc
+
+# Arduino, PlatformIO a výstupy překladu
+build/
+build-*/
+.pio/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.a
+*.log
+compile_commands.json
+
+# Pracovní soubory
+.DS_Store
+._*
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+Reels/
+*.mp4
+*.mov
+*.wav
