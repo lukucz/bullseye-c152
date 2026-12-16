@@ -3,7 +3,9 @@
 Při vrtání z ruky se špatně hlídá sklon ve dvou směrech najednou. **BullsEye** promění [M5Stack StopWatch C152](https://docs.m5stack.com/en/arduino/stopwatch/program) v terč na zadní straně vrtačky. Stačí si uložit správný směr a při dalším otvoru vrátit tečku do středu. Čím blíž je cíli, tím rychleji přístroj pípá. V nastavené toleranci tečka zezelená a přístroj krátce zavibruje.
 
 <p align="center">
-  <img src="docs/bullseye.gif" width="306" alt="Animace montáže magnetického držáku na vrtačku Makita a nasazení modulu C152 s terčem">
+  <img src="docs/bullseye.gif" width="306" alt="Montáž magnetického držáku na vrtačku Makita HP001G a nasazení modulu C152 s terčem">
+  <br>
+  Magnetický držák pro aku příklepovou vrtačku <strong>Makita HP001G (40 V max)</strong>
   <br>
   <a href="https://www.instagram.com/p/DhA32bpBOhk/"><strong>Podívat se na celé video na Instagramu</strong></a>
 </p>
@@ -18,7 +20,7 @@ K vyzkoušení stačí C152 a datový kabel USB-C. Modul má vestavěný pohybov
 2. **Zkus změnit náklon.** Nadzvedni jeden okraj. Vlevo uvidíš odchylku v ose X, dole v ose Y. Při odchylce přes 15° ukáže oranžový oblouk na okraji terče, kam se tečka posunula.
 3. **Vrať se na nulu.** Jakmile tečka zezelená, jsi v toleranci. Ta se vztahuje na celkovou úhlovou odchylku v obou osách dohromady. Výchozí hodnota je 1°.
 
-Pro použití na vrtačce upevni modul tak, aby osa vrtáku byla kolmá k rovině displeje. Držák musí vracet modul do stejné polohy bez vůle. Animace ukazuje magnetický držák pro vrtačku Makita. Tento repozitář obsahuje firmware, testy a diagnostiku. Modely držáku pro 3D tisk tu nejsou.
+Držák v animaci je navržený pro zadní kryt **Makity HP001G**. Firmware běží na modulu C152 nezávisle na typu vrtačky. Pro jiný model ověř, že držák sedí bez vůle a že je osa vrtáku kolmá k rovině displeje. Tento repozitář obsahuje firmware, testy a diagnostiku. Modely držáku pro 3D tisk tu nejsou.
 
 ## Jak zopakovat šikmý otvor
 
