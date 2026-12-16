@@ -10,7 +10,15 @@ Při vrtání z ruky se špatně hlídá sklon ve dvou směrech najednou. **Bull
   <a href="https://www.instagram.com/p/DhA32bpBOhk/"><strong>Podívat se na celé video na Instagramu</strong></a>
 </p>
 
-[Nahrání firmwaru](docs/instalace.md) · [Přehled ikon](docs/ikony.png) · [Diagnostika napájení](docs/napajeni.md)
+[STL, kusovník a montáž](STL/README.md) · [Nahrání firmwaru](docs/instalace.md) · [Přehled ikon](docs/ikony.png) · [Diagnostika napájení](docs/napajeni.md)
+
+## Držák pro Makitu HP001G
+
+Adaptér zůstává na vrtačce. Pouzdro s C152 můžeš sejmout a zase nasadit. Čtyři páry magnetů ho přitáhnou k adaptéru a středicí lišta se dvěma různě tvarovanými kolíky určí jeho polohu.
+
+Vytiskni [čtyři díly ve složce STL](STL/). Na sestavení potřebuješ **8 magnetů Ø 10 × 2,3 mm**, 4 zatavovací vložky M2,5 a dvě sady šroubů. Rámeček drží 4 šrouby M2,5 × 6 mm. U této Makity nahradily původní šrouby zadního krytu **4 nerezové šrouby 3,0 × 30 mm z Hornbachu**.
+
+V [návodu k montáži](STL/README.md) najdeš rozměry vložek, nastavení tisku a postup, jak před lepením ověřit polaritu magnetů. Firmware běží na C152 i bez držáku. Tvar adaptéru vychází ze zadního krytu HP001G, u jiných modelů není usazení ověřené.
 
 ## První měření
 
@@ -20,7 +28,7 @@ K vyzkoušení stačí C152 a datový kabel USB-C. Modul má vestavěný pohybov
 2. **Zkus změnit náklon.** Nadzvedni jeden okraj. Vlevo uvidíš odchylku v ose X, dole v ose Y. Při odchylce přes 15° ukáže oranžový oblouk na okraji terče, kam se tečka posunula.
 3. **Vrať se na nulu.** Jakmile tečka zezelená, jsi v toleranci. Ta se vztahuje na celkovou úhlovou odchylku v obou osách dohromady. Výchozí hodnota je 1°.
 
-Držák v animaci je navržený pro zadní kryt **Makity HP001G**. Firmware běží na modulu C152 nezávisle na typu vrtačky. Pro jiný model ověř, že držák sedí bez vůle a že je osa vrtáku kolmá k rovině displeje. Tento repozitář obsahuje firmware, testy a diagnostiku. Modely držáku pro 3D tisk tu nejsou.
+Na vrtačce zkontroluj, že držák sedí bez vůle a osa vrtáku je kolmá k rovině displeje. Ve stejné poloze vrtačky pouzdro několikrát sejmi a znovu nasaď. Údaj by se měl po ustálení vracet ke stejné hodnotě.
 
 ## Jak zopakovat šikmý otvor
 
@@ -61,4 +69,4 @@ Až budeš mít hotovo, klepni dole v menu na **v0.1 LuKu**. Otevře se [Brick B
 
 Nápad s terčem vychází z projektu [anetdev/bullseye](https://github.com/anetdev/bullseye). Orientace os odpovídá [ukázce M5Stack](https://github.com/m5stack/M5StopWatch-UserDemo/blob/main/main/hal/hal_imu.cpp). Při řešení vypínání pomohl [M5StopWatch-PowerDemo](https://github.com/m5stack/M5StopWatch-PowerDemo).
 
-Kód projektu, vlastní ikony, úvodní melodii včetně nahrávky i dokumentaci můžeš podle [licence 0BSD](LICENSE) kopírovat, upravovat a šířit i komerčně, bez povinného uvádění autora. Externí knihovny a odkazované projekty mají vlastní licence.
+Kód projektu, modely STL, vlastní ikony, úvodní melodii včetně nahrávky i dokumentaci můžeš podle [licence 0BSD](LICENSE) kopírovat, upravovat a šířit i komerčně, bez povinného uvádění autora. Externí knihovny a odkazované projekty mají vlastní licence.
